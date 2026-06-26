@@ -1,0 +1,19 @@
+{
+  "name": "tony-jamer-stark-bot",
+  "version": "3.0.0",
+  "description": "© Tony Jamer Stark - Advanced WhatsApp Multi-Device Bot",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@whiskeysockets/baileys": "^6.5.0",
+    "pino": "^8.15.0",
+    "@distube/ytdl-core": "^4.14.4",
+    "ytsr": "^3.8.0",
+    "node-fetch": "^2.6.7",
+    "qrcode-terminal": "^0.12.0",
+    "axios": "^1.6.0",
+    "moment-timezone": "^0.5.43"
+  }
+}
